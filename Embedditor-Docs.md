@@ -16,3 +16,26 @@ We have 3 main group options for any file: you can turn on optimization for your
 
 ## What to embed and what not
 
+If you want to exclude some phrase or part of the text from the embedding process, just highlight it with red color.
+
+![](https://embedditor.ai/images/embedditor_04.png)
+
+If you want to embed only some parts of the chunk content, you can highlight it with green color. In this case only highlighted parts will be sent to vector embeddings.
+
+![](https://embedditor.ai/images/embedditor_05.png)
+
+To exclude a full chunk with all its content from the search, you can check this checkbox.
+
+![](https://embedditor.ai/images/embedditor_07.png)
+
+## Checking what is being embedded
+
+You can always check what content has been embedded and by which vectors AI search is trying to "find" the nearest content by sense. You can click on the "See Embedding Options" link to see this text.
+
+![](https://embedditor.ai/images/embedditor_05.png)
+
+## Join chunks
+
+In some cases, you can see that one piece of information has been divided into 2 different chunks. It can mislead AI and it can give not correct answers, cause it won't see the full information answering your question. In this case, you can click on the "Join Chunks" button to join these chunks into one part of the content. But don't forget that your chunks shouldn't be more than 2000 symbols in length, cause in this case they can become too big for the LLM processing.
+
+![](https://embedditor.ai/images/embedditor_05.png)
