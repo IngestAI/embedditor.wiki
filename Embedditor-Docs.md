@@ -39,3 +39,9 @@ You can always check what content has been embedded and by which vectors AI sear
 In some cases, you can see that one piece of information has been divided into 2 different chunks. It can mislead AI and it can give not correct answers, cause it won't see the full information answering your question. In this case, you can click on the "Join Chunks" button to join these chunks into one part of the content. But don't forget that your chunks shouldn't be more than 2000 symbols in length, cause in this case they can become too big for the LLM processing.
 
 ![](https://embedditor.ai/images/embedditor_05.png)
+
+## How to check the result?
+
+To check the result you have a playground, where you can run queries and see changes of the AI Search results after you make changes in your chunks.
+
+![](https://embedditor.ai/images/embedditor_08.png)
