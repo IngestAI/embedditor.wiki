@@ -32,7 +32,7 @@ To exclude a full chunk with all its content from the search, you can check this
 
 You can always check what content has been embedded and by which vectors AI search is trying to "find" the nearest content by sense. You can click on the "See Embedding Options" link to see this text.
 
-![](https://embedditor.ai/images/embedditor_05.png)
+![](https://embedditor.ai/images/embedditor_06.png)
 
 ## Join chunks
 
